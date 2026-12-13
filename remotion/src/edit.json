@@ -1,0 +1,36 @@
+{
+  "title": "Scene gallery – every scene type, no footage needed",
+  "durationInSeconds": 34,
+  "captions": [],
+  "scenes": [
+    {"type": "painting", "start": 0, "end": 4, "note": "painting",
+     "props": {"image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Francesco_Hayez_008.jpg/1280px-Francesco_Hayez_008.jpg", "focusX": 45, "focusY": 38, "textX": 62, "textY": 20,
+       "text": {"small": "I fell in love", "big": "in San Diego.", "serif": true, "smallPos": "above-left", "size": 104}}},
+    {"type": "line", "start": 4, "end": 9, "note": "line + text",
+     "props": {"tone": "black", "stops": [
+       {"x": 540, "y": 960, "at": 0, "text": {"small": "pursuing your", "big": "calling", "serif": true}},
+       {"x": 1240, "y": 1500, "at": 1.4, "text": {"small": "you have the", "big": "agility", "smallPos": "above-right"}},
+       {"x": 1940, "y": 960, "at": 2.8, "text": {"small": "and the", "big": "courage.", "serif": true}}
+     ]}},
+    {"type": "graph", "start": 9, "end": 14, "note": "steps graph",
+     "props": {"preset": "steps", "steps": 5, "labels": [{"point": 10, "small": "go up and up in their", "big": "careers.", "smallPos": "above-left"}]}},
+    {"type": "quote", "start": 14, "end": 18, "note": "closing quote",
+     "props": {"tone": "blue", "lines": [
+       {"at": 0.2, "small": "that's what it means", "big": "to live", "smallPos": "above-left"},
+       {"at": 0.9, "big": "an entrepreneurial", "serif": true, "size": 104},
+       {"at": 1.6, "big": "life.", "small": "", "size": 112}
+     ]}},
+    {"type": "center-illustration", "start": 18, "end": 22, "note": "spiral",
+     "props": {"shape": "spiral", "texts": [{"at": 0.1, "small": "a lot of people are", "big": "spirals.", "serif": true, "y": 24}]}},
+    {"type": "side-illustration", "start": 22, "end": 26, "note": "half circle",
+     "props": {"halfCircle": {"text": "every 7 to 12 years", "side": "left"}, "side": "left",
+       "texts": [{"at": 0.3, "small": "take it down", "big": "to the studs", "serif": true, "x": 72, "y": 40, "size": 88}]}},
+    {"type": "callout", "start": 26, "end": 30, "note": "object callout",
+     "props": {"images": ["https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg/1280px-Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg", "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Francesco_Hayez_008.jpg/1280px-Francesco_Hayez_008.jpg", "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg/1280px-Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg"], "stagger": 0.35,
+       "label": {"at": 0.2, "small": "the first turn is", "big": "hardest.", "serif": true, "y": 17}}},
+    {"type": "center-illustration", "start": 30, "end": 34, "note": "duotone figure + cycling words",
+     "props": {"image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg/1280px-Caspar_David_Friedrich_-_Wanderer_above_the_sea_of_fog.jpg", "texts": [{"at": 0.1, "small": "maybe in 10 years I'll be a", "big": "", "y": 18}],
+       "cycle": {"words": ["circus clown", "firefighter", "scientist"], "every": 1.1, "y": 24}}}
+  ],
+  "sfx": []
+}
